@@ -12,7 +12,7 @@
 - 🔭 Currently working on **Python**, **Java**, and **Web Development** projects.
 - 🌱 Learning and strengthening my skills in **Full-Stack Development**, **Machine Learning**, and **Data Structures & Algorithms**.
 - 💬 Ask me about **Python, Java, HTML/CSS, and building practical apps**.
-- 📫 Reach me at: **sp12903478@gmail.com**
+- 📫 Reach me at: **sahilpawar8918@gmail.com**
 
 ---
 
